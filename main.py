@@ -128,7 +128,7 @@ def export_csv():
     # 加上 .encode('utf-8-sig') 告诉 Excel 这是带中文的 UTF-8
     response = Response(output.getvalue().encode('utf-8-sig'), mimetype="text/csv")
     # 这里的关键是 attachment, 它告诉浏览器：这不是网页，这是一个要下载的文件！
-    response.headers["Content-Dispositon"] = "attachment; filename=restaurant_export.csv"
+    response.headers["Content-Disposition"] = "attachment; filename=restaurant_export.csv"
     return response
 
 # ---------- 登录与登出路由 ----------
