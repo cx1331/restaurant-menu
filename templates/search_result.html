@@ -14,7 +14,7 @@
                     {% if m['quantity'] < 10 %}
                         <span class="low-stock">{{ m['quantity'] }}（库存不足）</span>
                     {% else %}
-                        {{ m['qauntity'] }}
+                        {{ m['quantity'] }}
                     {% endif %} |
                     单价: RM{{ "%.2f"|format(m['price']) }}
                 </li>
